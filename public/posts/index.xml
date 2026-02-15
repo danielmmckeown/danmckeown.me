@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Posts on Dan McKeown</title><link>https://danmckeown.me/posts/</link><description>Recent content in Posts on Dan McKeown</description><generator>Hugo -- 0.154.2</generator><language>en-us</language><lastBuildDate>Sat, 10 Jan 2026 17:14:32 +0900</lastBuildDate><atom:link href="https://danmckeown.me/posts/index.xml" rel="self" type="application/rss+xml"/><item><title>Hello, Indie Web</title><link>https://danmckeown.me/posts/hello-indie-web/</link><pubDate>Sat, 10 Jan 2026 00:00:00 +0000</pubDate><guid>https://danmckeown.me/posts/hello-indie-web/</guid><description>&lt;p&gt;This site is mine.&lt;/p&gt;
+&lt;p&gt;Built with:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Debian&lt;/li&gt;
+&lt;li&gt;Nginx&lt;/li&gt;
+&lt;li&gt;Hugo&lt;/li&gt;
+&lt;li&gt;Emacs&lt;/li&gt;
+&lt;li&gt;No platforms&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;More soon.&lt;/p&gt;</description></item></channel></rss>

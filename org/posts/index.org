@@ -1,0 +1,19 @@
+#+title: Dan McKeown
+#+hugo_section: posts
+#+hugo_auto_set_lastmod: t
+* Hello, Indie Web
+:PROPERTIES:
+:EXPORT_FILE_NAME: hello-indie-web
+:EXPORT_DATE: 2026-01-10
+:END:
+
+This site is mine.
+
+Built with:
+- Debian
+- Nginx
+- Hugo
+- Emacs
+- No platforms
+
+More soon.
